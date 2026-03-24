@@ -1,0 +1,7 @@
+Running: xsim.dir/traffic_behav/xsimk.exe -simmode gui -wdb traffic_behav.wdb -simrunnum 0 -socket 65502
+Design successfully loaded
+Design Loading Memory Usage: 10796 KB (Peak: 10796 KB)
+Design Loading CPU Usage: 46 ms
+Simulation completed
+Simulation Memory Usage: 11744 KB (Peak: 11744 KB)
+Simulation CPU Usage: 140 ms

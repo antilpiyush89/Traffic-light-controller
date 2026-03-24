@@ -1,0 +1,10 @@
+Time resolution is 1 ps
+Time =                    0 | CLEAR = 1 | SENSOR = 0 | HWY = 00 | CNTRY = 10
+Time =                20000 | CLEAR = 0 | SENSOR = 0 | HWY = 00 | CNTRY = 10
+Time =               110000 | CLEAR = 0 | SENSOR = 1 | HWY = 00 | CNTRY = 10
+Time =               115000 | CLEAR = 0 | SENSOR = 1 | HWY = 01 | CNTRY = 10
+Time =               125000 | CLEAR = 0 | SENSOR = 1 | HWY = 10 | CNTRY = 00
+Time =               210000 | CLEAR = 0 | SENSOR = 0 | HWY = 10 | CNTRY = 00
+Time =               215000 | CLEAR = 0 | SENSOR = 0 | HWY = 10 | CNTRY = 01
+Time =               225000 | CLEAR = 0 | SENSOR = 0 | HWY = 00 | CNTRY = 10
+$finish called at time : 310 ns : File "C:/Users/PIYUSH ANTIL/Documents/Electronics/Digital/Verilog Projects/Traffic light controller/Traffic light controller.srcs/sim_1/new/traffic_tb.v" Line 49
